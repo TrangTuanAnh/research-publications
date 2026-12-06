@@ -6,5 +6,4 @@ Nguyen Minh Phuc Khang, Trang Tuan Anh, Van-Hau Pham, and Nghi Hoang Khoa
 
 This study evaluates whether IPv4 identification (IPID) entropy and uniqueness improve the detection of suspicious fragmented DNS responses beyond fragment volume alone. The evaluated features offered limited decision-level gains and did not justify relaxing POPS rule Rℓ2 under the tested workloads.
 
-- [Research summary (PDF)](research-summary.pdf)
 - [Publication overview at InSecLab](https://inseclab.uit.edu.vn/sinh-vien-uit-nghien-cuu-cach-nhan-dien-tan-cong-dau-doc-dns-va-thach-thuc-trong-phat-hien-qua-phan-manh-ip/)
